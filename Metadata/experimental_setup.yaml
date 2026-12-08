@@ -17,8 +17,8 @@ missing_data_counts:
   Valence&Arousal_x: 9
   Valence&Arousal_y: 9
   Emotional_self: 10
-  Emotional_touch: 32
-  Continue: 10
+  Emotional_touch: 38
+  Continue: 4
   Input: 2772
   Valence: 9
   Arousal: 9
