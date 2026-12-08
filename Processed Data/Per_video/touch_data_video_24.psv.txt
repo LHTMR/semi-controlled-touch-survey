@@ -114,9 +114,9 @@ R_9RieMAzfuUZ0wtH|24|I am with a family member|he is touching his calves|we are 
 FS_2zI2jK9QKmpqOfZ|24||||||||||||Mobile||||horizontal hand|hand|horizontal|18|strong|hand horizontal 18 strong
 FS_0STuikNQr53PuhP|24||||||||||||Mobile||||horizontal hand|hand|horizontal|18|strong|hand horizontal 18 strong
 R_3GDKu8mI9yedrzr|24||||||||||||Mobile||||horizontal hand|hand|horizontal|18|strong|hand horizontal 18 strong
-R_2UgT8DotNtOzxg2|24|||||||||||Mobile|||||horizontal hand|hand|horizontal|18|strong|hand horizontal 18 strong
-R_1lfnRVlv0jf7YPW|24|||||||||||Mobile|||||horizontal hand|hand|horizontal|18|strong|hand horizontal 18 strong
-R_1k2jgLv5AZUhX9V|24|||||||||||Mobile|||||horizontal hand|hand|horizontal|18|strong|hand horizontal 18 strong
-R_1OOcdc2czZGjvmq|24|||||||||||Mobile|||||horizontal hand|hand|horizontal|18|strong|hand horizontal 18 strong
-R_3M6iUkyrfYLpNBK|24|||||||||||Mobile|||||horizontal hand|hand|horizontal|18|strong|hand horizontal 18 strong
-R_2V2MVVSkaw3ZBU9|24|||||||||||Mobile|||||horizontal hand|hand|horizontal|18|strong|hand horizontal 18 strong
+R_2UgT8DotNtOzxg2|24||||||||||||Mobile||||horizontal hand|hand|horizontal|18|strong|hand horizontal 18 strong
+R_1lfnRVlv0jf7YPW|24||||||||||||Mobile||||horizontal hand|hand|horizontal|18|strong|hand horizontal 18 strong
+R_1k2jgLv5AZUhX9V|24||||||||||||Mobile||||horizontal hand|hand|horizontal|18|strong|hand horizontal 18 strong
+R_1OOcdc2czZGjvmq|24||||||||||||Mobile||||horizontal hand|hand|horizontal|18|strong|hand horizontal 18 strong
+R_3M6iUkyrfYLpNBK|24||||||||||||Mobile||||horizontal hand|hand|horizontal|18|strong|hand horizontal 18 strong
+R_2V2MVVSkaw3ZBU9|24||||||||||||Mobile||||horizontal hand|hand|horizontal|18|strong|hand horizontal 18 strong
